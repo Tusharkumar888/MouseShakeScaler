@@ -1,0 +1,11 @@
+C:\Users\lenovo\source\repos\LocateMousePointer\bin\Debug\LocateMousePointer.exe.config
+C:\Users\lenovo\source\repos\LocateMousePointer\bin\Debug\LocateMousePointer.exe
+C:\Users\lenovo\source\repos\LocateMousePointer\bin\Debug\LocateMousePointer.pdb
+C:\Users\lenovo\source\repos\LocateMousePointer\bin\Debug\Topshelf.dll
+C:\Users\lenovo\source\repos\LocateMousePointer\bin\Debug\Topshelf.xml
+C:\Users\lenovo\source\repos\LocateMousePointer\obj\Debug\LocateMousePointer.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\LocateMousePointer\obj\Debug\LocateMousePointer.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\LocateMousePointer\obj\Debug\LocateMo.4B24A182.Up2Date
+C:\Users\lenovo\source\repos\LocateMousePointer\obj\Debug\LocateMousePointer.exe
+C:\Users\lenovo\source\repos\LocateMousePointer\obj\Debug\LocateMousePointer.pdb
+C:\Users\lenovo\source\repos\LocateMousePointer\obj\Debug\LocateMousePointer.exe.config
